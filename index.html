@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="clock-1605224.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <!-- EmailJS SDK -->
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"
+    ></script>
+    <script type="text/javascript">
+      (function () {
+        // Initialize EmailJS with your Public Key
+        emailjs.init("AszKwWBKzbqk5f0Qo");
+      })();
+    </script>
+    <title>CountDown Timer</title>
+  </head>
+  <body>
+    <div class="centralCard">
+      <h1 id="Header">CountDown Timer</h1>
+
+        <!-- HOMEWORK: Input Section -->
+        <div class="input-section">
+            <div class="input-group">
+                <label>End Time:</label>
+                <input type="datetime-local" id="end-input">
+            </div>
+            <button onclick="startCustomTimer()">START</button>
+        </div>
+
+      <div class="timer">
+        <div class="subtimers">
+          <div class="number" id="days">00</div>
+          <div class="label">days</div>
+        </div>
+        <div class="subtimers">
+          <div class="number" id="hours">00</div>
+          <div class="label">hours</div>
+        </div>
+        <div class="subtimers">
+          <div class="number" id="minutes">00</div>
+          <div class="label">minutes</div>
+        </div>
+        <div class="subtimers">
+          <div class="number" id="seconds">00</div>
+          <div class="label">seconds</div>
+        </div>
+      </div>
+
+      <h3>PROGRESS BAR</h3>
+
+      <div class="progress_bar"><div class="greenLine"></div></div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>

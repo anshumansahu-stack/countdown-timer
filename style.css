@@ -1,0 +1,136 @@
+*{
+    border: 0px;
+    padding:0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    height:100vh;
+    background-image: url('Landscape_back.svg'); /* 1. Link the image */
+    background-repeat: no-repeat;                   /* 2. Prevent tiling */
+    background-size: cover;                          /* 3. Scale to fit */
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.centralCard{
+    background-color: rgb(255, 255, 255,0.5);
+    border-radius: 20px;
+    height:500px;
+    width:1000px;
+    display:flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+}
+#Header{
+    font-family: "Orbitron", sans-serif;
+    font-size: 4rem;
+    font-weight: bold;
+}
+.timer{
+    display:flex;
+    height:100px;
+    justify-content:center;
+    width:900px;
+    align-items:center;
+    gap:60px;
+    
+}
+.subtimers{
+    background-color: rgba(45, 100, 0, 0.916);
+    border-radius: 20px;
+    height: 150px;
+    width: 150px;
+    display:flex;
+    flex-direction: column;
+    gap:10px;
+    justify-content:center;
+    align-items:center;
+}
+.number{
+    font-family: "Roboto", sans-serif;
+    font-size: 50px;
+    font-weight: 800;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+}
+.label{
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    font-weight: 350;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+}
+h3{
+    font-family: "BBH Bogle", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+}
+.progress_bar{
+    border: 2px solid darkgreen;
+    border-radius: 2rem;
+    height:53px;
+    width:900px;
+    overflow:hidden;
+}
+.greenLine{
+    background-color:darkgreen;
+    width:0%;
+    height:50px;
+    transition: width 1s ease-in-out;
+}
+
+/* NEW STYLES FOR INPUTS */
+.centralCard {
+    height: auto; 
+    padding: 40px;
+    gap: 30px;
+}
+
+.input-section {
+    display: flex;
+    gap: 20px;
+    align-items: flex-end;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.input-group label {
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="datetime-local"] {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #333;
+    font-family: "Roboto", sans-serif;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+button {
+    padding: 10px 25px;
+    border-radius: 10px;
+    background-color: darkgreen;
+    color: white;
+    font-family: "Orbitron", sans-serif;
+    cursor: pointer;
+    font-weight: bold;
+    height: 40px; /* match input height approximately */
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #2d6400;
+}
